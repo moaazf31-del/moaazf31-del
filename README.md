@@ -185,7 +185,7 @@ Explore the universe and discover its secrets!
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,vscode,github,git,linux,html,css,md&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,vscode,github,git,linux&theme=dark" />
 
 <br><br>
 
