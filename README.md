@@ -76,84 +76,111 @@ class AboutMe:
             "Clean and explore tables with Pandas | 用 Pandas 清洗与探索数据",
             "Compute arrays and matrix ops with NumPy | 用 NumPy 做数组与矩阵运算",
             "Build and test quantum circuits with Qiskit | 用 Qiskit 搭建并测试量子电路",
-            "Review Chinese, German, and Japanese vocabulary | 复习中文、德语和日语词汇",
+            "Review Chinese, German, and Jap<div align="center">
+
+<img src="https://vercel.app" width="100%" alt="MOAZ | 小王 XIAO WANG" />
+
+<br/><br/>
+
+<h3>🔴 ABOUT ME | 关于我 🟢</h3>
+
+</div>
+
+```python
+class Moaz:
+    def __init__(self):
+        self.name = "Moaz"
+        self.nickname = "小王 (Xiao Wang)"
+        self.github = "moaazf31-del"
+        self.theme = ["Red (#D32F2F / 红)", "Green (#2E7D32 / 绿)"]
+        self.role = "Python Learner | Data Analysis & Quantum Computing | 数据分析与量子计算学习者"
+        self.libraries = ["Pandas", "NumPy", "Qiskit"]
+        self.math_and_physics = [
+            "Linear Algebra (线性代数): vectors, matrices, eigenvalues, tensor products",
+            "Quantum Physics (量子物理): qubits, superposition, entanglement, measurement",
         ]
+        self.human_languages = [
+            "Chinese (中文)",
+            "German (德语)",
+            "Japanese (日语)",
+        ]
+        self.editor = "VS Code"
+        self.motto = "Code, Learn, Create! | 写代码、持续学习、不断创造！"
+
+    def say_hi(self):
+        print("Hello, World! 你好，世界！👋")
+
+    def daily_study(self):
+        return [
+            "Explore and clean datasets with Pandas | 用 Pandas 清洗与探索数据",
+            "Run vectorized array and matrix math with NumPy | 用 NumPy 做数组与矩阵运算",
+            "Build and simulate quantum circuits with Qiskit | 用 Qiskit 搭建并模拟量子电路",
+            "Practice Linear Algebra and Quantum Physics notes | 练习线性代数与量子物理笔记",
+            "Review Chinese, German, and Japanese every day | 每天复习中文、德语和日语",
+        ]
+
+me = Moaz()
+me.say_hi()
 ```
 
-<hr></hr>
+<div align="center">
 
-![Learning Track](https://shields.io)
+<br/>
 
-- <img alt="GIF" src="https://github.com" width="25" /> &nbsp; I'm **小王 (Xiaowang)**, building Python notebooks in **VS Code** with **Pandas**, **NumPy**, and **Qiskit**. | 我是 **小王**，在 **VS Code** 中使用 **Pandas**、**NumPy** 和 **Qiskit** 编写 Python 笔记与实验。 <img align="right" src="https://githubusercontent.com" alt="Penguin" width="15%" /><br>
-- <img src="https://github.com" width="20" />&nbsp;&nbsp;&nbsp; Data analysis workflow: loading datasets, cleaning missing values, grouping, and summarizing with **Pandas** and **NumPy**. | 数据分析流程：使用 **Pandas** 和 **NumPy** 读取数据、处理缺失值、分组统计与数值计算。 <br>
-- <img src="https://github.com" width="25" />&nbsp;&nbsp; **Linear Algebra** foundations: vectors, inner products, unitary matrices, eigenvalues, eigenvectors, and tensor products. | **线性代数**基础：向量、内积、酉矩阵、特征值、特征向量与张量积。 <br>
-- <img src="https://github.com" width="14" />&nbsp;&nbsp;&nbsp; **Quantum Physics** &amp; **Qiskit**: qubits on the Bloch sphere, superposition, quantum gates, entanglement, and circuit measurement. | **量子物理**与 **Qiskit**：布洛赫球上的量子比特、叠加态、量子门、纠缠与电路测量。 <br>
-- <img src="https://github.com" width="25" /> &nbsp; Studying three languages side by side: **Chinese (中文)**, **German (德语)**, and **Japanese (日语)**. | 同时学习三门语言：**中文**、**德语** 和 **日语**。 <br>
-- <img src="https://github.com" width="25" /> &nbsp; Find my repositories on GitHub / 在 GitHub 查看我的仓库: **[moaazf31-del](https://github.com)** <br>
+<h3>🟢 TECH STACK | 技术栈与学习方向 🔴</h3>
 
-<hr></hr>
+<img src="https://skillicons.dev" alt="Tech Icons | 技术图标" />
 
-![Deep Dive](https://shields.io)
+<br/><br/>
+
+![Python](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+![Qiskit](https://shields.io)
+![VS Code](https://shields.io)
+
+<br/>
+
+![Linear Algebra](https://shields.io)
+![Quantum Physics](https://shields.io)
+
+<br/>
+
+![Chinese](https://shields.io)
+![German](https://shields.io)
+![Japanese](https://shields.io)
+
+<br/><br/>
+
+<h3>🔴 STUDY DETAILS | 学习详情 🟢</h3>
 
 <details>
-  <summary><strong>Data Analysis &amp; Scientific Python | 数据分析与科学计算 (Pandas &amp; NumPy)</strong></summary>
-  <br>
-  - Vectorized array math, broadcasting, reshaping, and matrix multiplication with <strong>NumPy</strong>. | 使用 <strong>NumPy</strong> 进行向量化数组运算、广播机制、维度变换与矩阵乘法。<br>
-  - Filtering, sorting, merging, groupby aggregations, and quick exploratory checks with <strong>Pandas</strong>. | 使用 <strong>Pandas</strong> 进行数据筛选、排序、合并、分组聚合与探索性分析。<br>
+  <summary><strong>Data Analysis &amp; Scientific Python | 数据分析与科学计算 (Pandas · NumPy)</strong></summary>
+  <br/>
+  Loading datasets, cleaning missing values, filtering, grouping, and aggregating tables with <strong>Pandas</strong>. | 使用 <strong>Pandas</strong> 读取数据、处理缺失值、筛选、分组与聚合。<br/>
+  Vectorized arrays, broadcasting, reshaping, dot products, and matrix operations with <strong>NumPy</strong>. | 使用 <strong>NumPy</strong> 进行向量化数组、广播机制、维度变换、点积与矩阵运算。<br/>
 </details>
 
 <details>
   <summary><strong>Linear Algebra &amp; Quantum Physics | 线性代数与量子物理 (Qiskit)</strong></summary>
-  <br>
-  - Connecting ket notation, Hilbert spaces, and matrix operators directly to Python arrays. | 将狄拉克右矢记号、希尔伯特空间与矩阵算符直接对应到 Python 数组。<br>
-  - Building single-qubit and multi-qubit circuits in <strong>Qiskit</strong> and inspecting statevectors and measurement counts. | 在 <strong>Qiskit</strong> 中构建单比特与多比特量子电路，并观察态矢量与测量计数。<br>
+  <br/>
+  Vectors, inner products, unitary matrices, eigenvalues, eigenvectors, and tensor products. | 向量、内积、酉矩阵、特征值、特征向量与张量积。<br/>
+  Qubits, superposition, quantum gates, entanglement, and circuit measurement in <strong>Qiskit</strong>. | 在 <strong>Qiskit</strong> 中学习量子比特、叠加态、量子门、纠缠与电路测量。<br/>
 </details>
 
 <details>
-  <summary><strong>Multilingual Corner | 多语言学习角 (中文 · 德语 · 日语)</strong></summary>
-  <br>
-  - <strong>Chinese (中文):</strong> 你好，我是小王！我喜欢用 Python 做数据分析和量子计算实验。<br>
-  - <strong>German (德语):</strong> Hallo! Ich lerne Deutsch zusammen mit Chinesisch, Japanisch, Mathematik und Quantenphysik. | 你好！我在同时学习德语、中文、日语、数学和量子物理。<br>
-  - <strong>Japanese (日语):</strong> こんにちは！Python と線形代数、量子物理学を毎日勉強しています。 | 你好！我每天都在学习 Python、线性代数和量子物理。<br>
+  <summary><strong>Languages Corner | 多语言学习角 (中文 · 德语 · 日语)</strong></summary>
+  <br/>
+  <strong>Chinese | 中文:</strong> 你好！我是小王，正在用 Python 学习数据分析、线性代数和量子物理。<br/>
+  <strong>German | 德语:</strong> Hallo! Ich lerne Deutsch zusammen mit Chinesisch, Japanisch, linearer Algebra und Quantenphysik. | 你好！我在同时学习德语、中文、日语、线性代数和量子物理。<br/>
+  <strong>Japanese | 日语:</strong> こんにちは！Python と線形代数、量子物理学を毎日勉強しています。 | 你好！我每天都在学习 Python、线性代数和量子物理。<br/>
 </details>
 
-<hr></hr>
+<br/><br/>
 
-<div align="center">
+<h3>🔴 GITHUB STATISTICS | GITHUB 统计 🟢</h3>
 
-![Stats Header](https://shields.io)
-
-<br>
-
-<a href="https://github.com">
-  <img src="https://vercel.app" width="48%" alt="GitHub Stats | GitHub 统计" />
-  <img src="https://vercel.app" width="48%" alt="Top Languages | 常用语言" />
-</a>
-
-<br>
-
-<details>
-  <summary><strong>More Stats &amp; Activity | 更多统计与动态</strong></summary>
-  <br>
-  <img src="https://herokuapp.com" width="65%" alt="Contribution Streak | 连续提交统计" />
-</details>
-
-<hr></hr>
-
-![Code Cycle](https://shields.io)
-
-<br>
-
-<img src="https://githubusercontent.com" width="10%" alt="Broken system | 报错了"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="10%" alt="It's working | 跑通了"/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://githubusercontent.com" width="10%" alt="Working but why | 跑通了但不知道为什么"/><br>
-
-<br>
-
-![Footer Green](https://shields.io)
-![Footer Red](https://shields.io)
+<img src="https://vercel.app" width="48%" alt="GitHub Stats | GitHub 统计" />
+<img src="https://vercel.app" width="48%" alt="Top Languages | 常用语言" />
 
 </div>
-
