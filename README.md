@@ -1,83 +1,5 @@
 <div align="center">
 
-<img src="https://github.com" href="https://github.com" alt="Hello Coders | 你好，开发者" width="62%"/> <br>
-<img src="https://github.com" href="https://github.com" alt="Workspace | 工作空间" width="42%"/><br>
-
-![Banner](https://shields.io)
-![Theme](https://shields.io)
-
-<br>
-
-<details>
-<p><strong> <summary> Busy studying &amp; coding | 正在学习与编程中 : </summary> </strong></p>
-
-Python · Pandas · NumPy · Qiskit · Linear Algebra (线性代数) · Quantum Physics (量子物理) · Chinese (中文) · German (德语) · Japanese (日语) <br>
-
-</details>
-
-<br>
-
-![Profile Views](https://komarev.com)
-![Status](https://shields.io)
-![GitHub](https://shields.io)
-![Editor](https://shields.io)
-
-</div>
-
-<hr></hr>
-
-![Section](https://shields.io)
-![Colon](https://shields.io)
-
-<br>
-
-![Python](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-![Qiskit](https://shields.io)
-![Data Analysis](https://shields.io)
-![VS Code](https://shields.io)
-![Jupyter](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Markdown](https://shields.io)
-![Linear Algebra](https://shields.io)
-![Quantum Physics](https://shields.io)
-![Chinese](https://shields.io)
-![German](https://shields.io)
-![Japanese](https://shields.io)
-
-```python
-# study_and_tools organized | 学习与工具完整清单
-
-class AboutMe:
-    name = "小王 (Xiaowang)"
-    github = "moaazf31-del"
-    palette = ["Red (#D32F2F / 红)", "Green (#2E7D32 / 绿)"]
-
-    my_stack = {
-        "Language": ["Python"],
-        "Libraries": ["Pandas", "NumPy", "Qiskit"],
-        "Focus": ["Data Analysis (数据分析)", "Quantum Simulation (量子模拟)"],
-        "Math_And_Physics": [
-            "Linear Algebra (线性代数): vectors, matrices, eigenvalues, tensor products",
-            "Quantum Physics (量子物理): qubits, superposition, entanglement, measurement",
-        ],
-        "Human_Languages": [
-            "Chinese (中文)",
-            "German (德语)",
-            "Japanese (日语)",
-        ],
-        "Workspace": ["Visual Studio Code", "Git", "GitHub"],
-    }
-
-    def daily_loop(self):
-        return [
-            "Clean and explore tables with Pandas | 用 Pandas 清洗与探索数据",
-            "Compute arrays and matrix ops with NumPy | 用 NumPy 做数组与矩阵运算",
-            "Build and test quantum circuits with Qiskit | 用 Qiskit 搭建并测试量子电路",
-            "Review Chinese, German, and Jap<div align="center">
-
 <img src="https://vercel.app" width="100%" alt="MOAZ | 小王 XIAO WANG" />
 
 <br/><br/>
@@ -127,9 +49,17 @@ me.say_hi()
 
 <br/>
 
-<h3>🟢 TECH STACK | 技术栈与学习方向 🔴</h3>
+<h3>🟢 TECH STACK &amp; STUDIES | 技术栈与学习方向 🔴</h3>
 
-<img src="https://skillicons.dev" alt="Tech Icons | 技术图标" />
+<img src="https://skillicons.dev" height="48" alt="Python, VS Code, Git, GitHub" />
+<img src="./icons/pandas.svg" width="48" height="48" alt="Pandas" />
+<img src="./icons/numpy.svg" width="48" height="48" alt="NumPy" />
+<img src="./icons/qiskit.svg" width="48" height="48" alt="Qiskit" />
+<img src="./icons/linear-algebra.svg" width="48" height="48" alt="Linear Algebra | 线性代数" />
+<img src="./icons/quantum-physics.svg" width="48" height="48" alt="Quantum Physics | 量子物理" />
+<img src="./icons/chinese.svg" width="48" height="48" alt="Chinese | 中文" />
+<img src="./icons/german.svg" width="48" height="48" alt="German | 德语" />
+<img src="./icons/japanese.svg" width="48" height="48" alt="Japanese | 日语" />
 
 <br/><br/>
 
@@ -184,3 +114,84 @@ me.say_hi()
 <img src="https://vercel.app" width="48%" alt="Top Languages | 常用语言" />
 
 </div>
+Use code with caution.
+
+2) ملفات الأيقونات جوه فولدر icons/ (جنب README.md)
+
+اعمل فولدر باسم icons جوه نفس المستودع وحط فيه الـ 8 ملفات دول عشان الأيقونات المربعة تظهر جنب أيقونات Python وVS Code وGit وGitHub بنفس الحجم والحواف المدورة:
+icons/pandas.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <rect x="74" y="48" width="22" height="62" rx="6" fill="#FFFFFF"/>
+  <rect x="74" y="122" width="22" height="22" rx="6" fill="#D32F2F"/>
+  <rect x="74" y="156" width="22" height="52" rx="6" fill="#FFFFFF"/>
+  <rect x="117" y="72" width="22" height="136" rx="6" fill="#FFFFFF"/>
+  <rect x="160" y="48" width="22" height="52" rx="6" fill="#FFFFFF"/>
+  <rect x="160" y="112" width="22" height="22" rx="6" fill="#2E7D32"/>
+  <rect x="160" y="146" width="22" height="62" rx="6" fill="#FFFFFF"/>
+</svg>
+Use code with caution.
+icons/numpy.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <polygon points="128,44 202,86 128,128 54,86" fill="#4DABCF"/>
+  <polygon points="54,96 122,135 122,212 54,173" fill="#4D77CF"/>
+  <polygon points="202,96 134,135 134,212 202,173" fill="#2E7D32"/>
+</svg>
+Use code with caution.
+icons/qiskit.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <circle cx="128" cy="128" r="68" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+  <ellipse cx="128" cy="128" r="68" rx="26" fill="none" stroke="#2E7D32" stroke-width="8"/>
+  <line x1="128" y1="60" x2="128" y2="196" stroke="#FFFFFF" stroke-width="8"/>
+  <line x1="128" y1="128" x2="176" y2="82" stroke="#D32F2F" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="176" cy="82" r="10" fill="#D32F2F"/>
+</svg>
+Use code with caution.
+icons/linear-algebra.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <path d="M84 62 H62 V194 H84" fill="none" stroke="#2E7D32" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M172 62 H194 V194 H172" fill="none" stroke="#D32F2F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="104" y="114" fill="#FFFFFF" font-family="monospace" font-size="38" font-weight="bold">1</text>
+  <text x="138" y="114" fill="#4ADE80" font-family="monospace" font-size="38" font-weight="bold">0</text>
+  <text x="104" y="168" fill="#F87171" font-family="monospace" font-size="38" font-weight="bold">0</text>
+  <text x="138" y="168" fill="#FFFFFF" font-family="monospace" font-size="38" font-weight="bold">1</text>
+</svg>
+Use code with caution.
+icons/quantum-physics.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <ellipse cx="128" cy="128" rx="74" ry="28" transform="rotate(0 128 128)" fill="none" stroke="#4ADE80" stroke-width="9"/>
+  <ellipse cx="128" cy="128" rx="74" ry="28" transform="rotate(60 128 128)" fill="none" stroke="#F87171" stroke-width="9"/>
+  <ellipse cx="128" cy="128" rx="74" ry="28" transform="rotate(120 128 128)" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <circle cx="128" cy="128" r="14" fill="#D32F2F"/>
+</svg>
+Use code with caution.
+icons/chinese.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#D32F2F"/>
+  <text x="128" y="160" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="112" font-weight="bold">中</text>
+</svg>
+Use code with caution.
+icons/german.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <text x="128" y="156" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="88" font-weight="bold">DE</text>
+  <rect x="64" y="182" width="128" height="10" rx="5" fill="#D32F2F"/>
+</svg>
+Use code with caution.
+icons/japanese.svg
+xml
+<svg xmlns="http://w3.org" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="60" fill="#2E7D32"/>
+  <text x="128" y="160" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="112" font-weight="bold">日</text>
+</svg>
